@@ -1,6 +1,7 @@
 # 🐛 Errors
 
 <details>
+
 ```terminal
 Todoser [master●●] % rails s                                   
 Warning: the running version of Bundler (2.1.2) is older than the version that created the lockfile (2.3.4). We suggest you to upgrade to the version that created the lockfile by running `gem install bundler:2.3.4`.
@@ -55,4 +56,7 @@ Since there is no EDITOR or BETTER_ERRORS_EDITOR environment variable, using Tex
 - Goodbye!
 Exiting
 ```
+
 </details>
+
+> Note: You must restart `bin/webpack-dev-server` for changes to take effect
