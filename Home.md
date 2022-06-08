@@ -1,3 +1,13 @@
 # Welcome to the Todoser wiki!
 
  [ [DB](https://github.com/vovs03/Todoser/wiki/DB) | [Docker](https://github.com/vovs03/Todoser/wiki/Docker) | [Errors](https://github.com/vovs03/Todoser/wiki/Errors) | [🐙 Git commands](https://github.com/vovs03/Todoser/wiki/Git)]
+
+## Todoser start locally
+
+> попробуй запустить yarn add popper.js@^1.16.1
+> ну и потом bin/webpack-dev-server
+> останови проект -> удали папку node_modules -> rails webpacker:install -> yarn install -> bundle install -> rails server
+
+- `yarn install` 
+- `bundle install`
+- `rails server`
