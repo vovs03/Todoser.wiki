@@ -8,3 +8,7 @@
 ## Links
 
 - [rails-internationalization-i18n-api](http://rusrails.ru/rails-internationalization-i18n-api)
+
+### Workflow | Github
+
+- :octocat: [Ревью кода системы средствами git](https://habr.com/ru/post/490608/)
