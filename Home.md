@@ -8,7 +8,7 @@
 
 ## Todoser start locally
 
-- [🏗 Placement]()
+- [🏗 Placement](https://github.com/vovs03/Todoser/wiki/Placement%5Bhome,-ubuntu%5D)
 
 > попробуй запустить yarn add popper.js@^1.16.1
 > ну и потом bin/webpack-dev-server
