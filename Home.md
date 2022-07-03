@@ -8,6 +8,8 @@
 
 ## Todoser start locally
 
+- [🏗 Placement]()
+
 > попробуй запустить yarn add popper.js@^1.16.1
 > ну и потом bin/webpack-dev-server
 > останови проект -> удали папку node_modules -> rails webpacker:install -> yarn install -> bundle install -> rails server
