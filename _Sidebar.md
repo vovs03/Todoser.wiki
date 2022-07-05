@@ -20,3 +20,8 @@
 `[Покрытие тестами]`
 ![test coverage - gem simplecov](https://user-images.githubusercontent.com/21124057/172478129-47615d0c-95b0-47e7-8fa0-4495d7eab8a3.jpg)
 
+---
+
+# **:Q** Проблема с запуском тестов
+
+- :a: Установить `Todoser/config/master.key` Спросить в чатике **Tg**
