@@ -2,6 +2,13 @@
 
 Гем? [i18n](https://github.com/ruby-i18n/i18n) `https://github.com/ruby-i18n/i18n`
 
+# Q: Я не могу стянуть с мастера
+
+![git-fork-clone-flow](https://user-images.githubusercontent.com/21124057/177376598-6666f481-5977-4e27-bab5-86bbaf2117eb.png)
+
+- :a: [git-setup-remote](https://www.neonscience.org/resources/learning-hub/tutorials/git-setup-remote)
+
+
 
 ---
 
