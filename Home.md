@@ -102,5 +102,25 @@ extconf failed, exit code 1
 Gem files will remain installed in /Users/vovs03/.rvm/gems/ruby-2.7.0@rails614/gems/pg-1.4.1 for inspection.
 Results logged to /Users/vovs03/.rvm/gems/ruby-2.7.0@rails614/extensions/x86_64-darwin-19/2.7.0/pg-1.4.1/gem_make.out
 ➜  Todoser git:(master) ✗ 
-
 ```
+
+- `brew install libpq`
+
+⚠️ 
+```terminal
+==> libpq
+libpq is keg-only, which means it was not symlinked into /usr/local,
+because conflicts with postgres formula.
+
+If you need to have libpq first in your PATH, run:
+  echo 'export PATH="/usr/local/opt/libpq/bin:$PATH"' >> ~/.zshrc
+
+For compilers to find libpq you may need to set:
+  export LDFLAGS="-L/usr/local/opt/libpq/lib"
+  export CPPFLAGS="-I/usr/local/opt/libpq/include"
+
+For pkg-config to find libpq you may need to set:
+  export PKG_CONFIG_PATH="/usr/local/opt/libpq/lib/pkgconfig"
+```
+
+- [x] 👍🏻 `gem install pg`
