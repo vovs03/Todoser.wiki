@@ -21,3 +21,4 @@ Webpacker can't find `application.js` in `/Users/vovs03/GitHub/Todoser/public/pa
 3. You have misconfigured Webpacker's `config/webpacker.yml` file.
 
 - `rails webpacker:install`
+- `rails s`
